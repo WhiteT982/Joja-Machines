@@ -686,6 +686,8 @@
 "config.Joja Machines Store Location.description": "Left Joja: Compatible with JojaFlex and SVE, Middle Joja: Compatible with Joja Sells it Too and SVE, Right Joja: Compatible with Joja Sells it Too and JojaFlex. DO NOT use with SVE.",
 "config.Enable Alternate Textures.name": "Enable Alternate Textures",
 "config.Enable Alternate Textures.description": "Enables alternate textures for Joja Products (Pale Ale, Mead, Beer, etc).",
+"config.Enable Alternate Machine Textures.name": "Enable Alternate Machine Textures",
+"config.Enable Alternate Machine Textures.description": "Enables alternate textures for the Joja Machines.",
 "config.section.Machine Unlocks.name": "Machine Unlocks",
 "config.Unlock the Battery Charger.name": "Unlock the Battery Charger",
 "config.Unlock the Battery Charger.description": "Unlock the Joja Battery Charger at JojaMart.",

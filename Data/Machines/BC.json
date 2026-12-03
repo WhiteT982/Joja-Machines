@@ -9,7 +9,7 @@
           "Name": "Adam.Joja_Keg",
           "DisplayName": "{{i18n:Adam.Joja_Keg.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_Keg.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "0"
         }
       }
@@ -23,7 +23,7 @@
           "Name": "Adam.Joja_PreservesJar",
           "DisplayName": "{{i18n:Adam.Joja_PreservesJar.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_PreservesJar.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "1"
         }
       }
@@ -37,7 +37,7 @@
           "Name": "Adam.Joja_Dehydrator",
           "DisplayName": "{{i18n:Adam.Joja_Dehydrator.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_Dehydrator.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "2"
         }
       }
@@ -51,7 +51,7 @@
           "Name": "Adam.Joja_FishSmoker",
           "DisplayName": "{{i18n:Adam.Joja_FishSmoker.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_FishSmoker.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "3"
         }
       }
@@ -65,7 +65,7 @@
           "Name": "Adam.Joja_WormBin",
           "DisplayName": "{{i18n:Adam.Joja_WormBin.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_WormBin.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "5"
         }
       }
@@ -79,7 +79,7 @@
           "Name": "Adam.Joja_ChumMaker",
           "DisplayName": "{{i18n:Adam.Joja_ChumMaker.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_ChumMaker.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "6"
         }
       }
@@ -93,7 +93,7 @@
           "Name": "Adam.Joja_CheesePress",
           "DisplayName": "{{i18n:Adam.Joja_CheesePress.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_CheesePress.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "7"
         }
       }
@@ -107,7 +107,7 @@
           "Name": "Adam.Joja_HoneyMaker",
           "DisplayName": "{{i18n:Adam.Joja_HoneyMaker.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_HoneyMaker.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "8"
         }
       }
@@ -121,7 +121,7 @@
           "Name": "Adam.Joja_MayoMachine",
           "DisplayName": "{{i18n:Adam.Joja_MayoMachine.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_MayoMachine.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "10"
         }
       }
@@ -135,7 +135,7 @@
           "Name": "Adam.Joja_Generator",
           "DisplayName": "{{i18n:Adam.Joja_Generator.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_Generator.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "11",
           "ContextTags": [
           "custom_crab_pot_item",
@@ -154,7 +154,7 @@
           "Name": "Adam.Joja_FishTrap",
           "DisplayName": "{{i18n:Adam.Joja_FishTrap.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_FishTrap.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "13",
           "ContextTags": [
           "custom_crab_pot_item",
@@ -173,7 +173,7 @@
           "Name": "Adam.Joja_OilMaker",
           "DisplayName": "{{i18n:Adam.Joja_OilMaker.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_OilMaker.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "15"
         }
       }
@@ -187,7 +187,7 @@
           "Name": "Adam.Joja_Loom",
           "DisplayName": "{{i18n:Adam.Joja_Loom.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_Loom.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "16"
         }
       }
@@ -201,7 +201,7 @@
           "Name": "Adam.Joja_Furnace",
           "DisplayName": "{{i18n:Adam.Joja_Furnace.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_Furnace.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "18"
         }
       }
@@ -215,7 +215,7 @@
           "Name": "Adam.Joja_TackleBin",
           "DisplayName": "{{i18n:Adam.Joja_TackleBin.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_TackleBin.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "20"
         }
       }
@@ -229,7 +229,7 @@
           "Name": "Adam.Joja_SeedMaker",
           "DisplayName": "{{i18n:Adam.Joja_SeedMaker.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_SeedMaker.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "21"
         }
       }
@@ -243,7 +243,7 @@
           "Name": "Adam.Joja_SeedSorter",
           "DisplayName": "{{i18n:Adam.Joja_SeedSorter.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_SeedSorter.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "22"
         }
       }
@@ -257,7 +257,7 @@
           "Name": "Adam.Joja_BatteryCharger",
           "DisplayName": "{{i18n:Adam.Joja_BatteryCharger.DisplayName}}",
           "Description": "{{i18n:Adam.Joja_BatteryCharger.Description}}",
-          "Texture": "{{InternalAssetKey: assets/jojamachines.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachines{{machinestyle}}.png}}",
           "SpriteIndex": "23"
         }
       }

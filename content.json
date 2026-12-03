@@ -12,6 +12,11 @@
       "Default": "true",
       "Description": "Enables alternate textures for Joja Products (Pale Ale, Mead, Beer, etc)."
     },
+    "Enable Alternate Machine Textures": {
+      "AllowValues": "true, false",
+      "Default": "false",
+      "Description": "Enables alternate machine textures for the Joja Machines"
+    },
     "Unlock the Battery Charger": {
       "AllowValues": "true, false",
       "Default": "false",
@@ -136,6 +141,20 @@
          "When": {
             "Enable Alternate Textures": "true"
          }
+      },
+      {
+         "Name": "MachineStyle",
+         "Value": "base",
+         "When": {
+            "Enable Alternate Machine Textures": "false"
+         }
+      },
+      {
+         "Name": "MachineStyle",
+         "Value": "alternate",
+         "When": {
+            "Enable Alternate Machine Textures": "true"
+         }
       }
    ],
   "Changes": [
@@ -204,13 +223,13 @@
     {
       "Action": "Load",
       "Target": "Maps/PROevent",
-      "FromFile": "assets/Maps/PROevent.tmx",
+      "FromFile": "assets/Maps/PROevent{{machinestyle}}.tmx",
       "Priority": "Low"
     },
     {
       "Action": "Load",
       "Target": "Maps/PROeventSVE",
-      "FromFile": "assets/Maps/PROeventSVE.tmx",
+      "FromFile": "assets/Maps/PROeventSVE{{machinestyle}}.tmx",
       "Priority": "Low"
     },
     {

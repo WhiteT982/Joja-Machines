@@ -14,7 +14,7 @@
           "CanBePlacedOutdoors": true,
           "CanBePlacedIndoors": true,
           "IsLamp": false,
-          "Texture": "{{InternalAssetKey: assets/jojamachinesPRO.png}}",
+          "Texture": "{{InternalAssetKey: assets/jojamachinesPRO{{machinestyle}}.png}}",
           "SpriteIndex": 23,
           "ContextTags": null,
           "CustomFields": null
